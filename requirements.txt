@@ -1,0 +1,38 @@
+# Dependencias para el detector de nombres de usuario
+
+# Procesamiento de imágenes
+opencv-python==4.8.1.78
+Pillow==10.0.1
+
+# OCR (Reconocimiento de texto)
+pytesseract==0.3.13
+
+# Procesamiento de video
+imageio==2.31.5
+imageio-ffmpeg==0.4.9
+
+# Utilidades
+numpy==1.26.4
+pathlib2==2.3.7
+
+# Logging y configuración
+colorlog==6.7.0
+
+# Expresiones regulares y procesamiento de texto
+regex==2023.10.3
+
+# Manejo de archivos
+pathlib==1.0.1
+pytest-shutil==1.8.1
+
+# Argumentos de línea de comandos
+argparse==1.4.0
+
+# Opcional: Para mejorar el rendimiento
+numba==0.58.1
+
+# Opcional: Para procesamiento de video más avanzado
+scikit-image==0.21.0
+
+# Opcional: Para análisis de texto más avanzado
+nltk==3.8.1
