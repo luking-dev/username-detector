@@ -2,7 +2,7 @@
 
 # Procesamiento de imágenes
 opencv-python==4.8.1.78
-Pillow==10.0.1
+Pillow==10.3.0
 
 # OCR (Reconocimiento de texto)
 pytesseract==0.3.13
