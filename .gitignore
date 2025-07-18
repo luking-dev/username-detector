@@ -14,3 +14,6 @@ username_detector.log
 
 # MacOS files
 .DS_Store
+
+# Debug files
+debug_roi.png
