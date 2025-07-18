@@ -17,3 +17,6 @@ username_detector.log
 
 # Debug files
 debug_roi.png
+
+# Media files
+output/*
