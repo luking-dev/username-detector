@@ -35,4 +35,4 @@ numba==0.58.1
 scikit-image==0.21.0
 
 # Opcional: Para análisis de texto más avanzado
-nltk==3.8.1
+nltk==3.9.3
